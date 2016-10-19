@@ -3,7 +3,7 @@ IARC Runner is a finite-state-machine where each state will run a module(s) depe
 
 ## Background Modules - Always Running
 1. AI/Herding
-2. ark-control
+2. ark-controls
 
 ## State List
 1. Localise -> State-Estimation based on data from optical-flow, grid-localise
